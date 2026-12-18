@@ -1,6 +1,6 @@
 # Hi, I’m Luis 👋
 
-I work in enterprise IT infrastructure. I learn best by tinkering with things, figuring out how they work, and seeing what I can improve.
+I work in enterprise IT infrastructure, with a primary focus on virtualization. I learn best by tinkering with things, figuring out how they work, and seeing what I can improve.
 
 ## What I’m working on
 
